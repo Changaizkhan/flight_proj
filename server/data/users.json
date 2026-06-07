@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "fallback-admin-id",
+    "username": "flyways",
+    "email": "flywayys197@gmail.com",
+    "passwordHash": "$2b$10$QEfRNxZsx9y7UlNFmDgI1eRWHmY0K71FB0e3hDriBkiUykxgPyNu6",
+    "name": "Flyawways Admin",
+    "role": "superadmin",
+    "createdAt": "2026-05-22T00:00:00.000Z",
+    "updatedAt": "2026-05-22T00:00:00.000Z"
+  }
+]

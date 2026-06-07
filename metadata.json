@@ -1,0 +1,6 @@
+{
+  "name": "Airline Booking Admin Dashboard",
+  "description": "A high-performance Full-Stack Airline Ticket Booking Admin Dashboard featuring real-time analytics, booking search and filters, security tracking, and document export services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
